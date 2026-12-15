@@ -42,3 +42,7 @@ Membuat body dengan 2 baris di sebelah kiri dan 1 baris di sebelah kanan tetapi 
 ```
 
 Yang terakhir adalah menambahkan footer dengan 1 baris dan satu colom dengan memakan 1 kolom lagi.
+
+Untuk hasih akhir adalah seperti berikut:
+
+![alt text](preview.png)
