@@ -1,0 +1,57 @@
+﻿.container {
+  margin: 50px;
+  height: 206px;
+  position: relative;
+}
+.header, .nav, .section, .article, .aside, .footer {
+  position: absolute;
+  border: 1px solid;
+  text-align: center;
+}
+
+.header, .nav, .section, .article, .footer {
+  height: 40px;
+}
+
+.header, .nav, .footer {
+  left: 0;
+  right: 0;
+}
+
+.section, .article {
+  left: 0;
+  right: 210px;
+}
+
+.header {
+  top: 0;
+  background-color: lightblue;
+}
+
+.nav {
+  top: 41px;
+  background-color: lightpink;
+}
+
+.section {
+  top: 82px;
+  background-color: lightblue;
+}
+
+.article {
+  top: 123px;
+  background-color: cadetblue;
+}
+
+.aside {
+  top: 82px;
+  bottom: 41px;
+  right: 0;
+  width: 210px;
+  background-color: antiquewhite;
+}
+
+.footer {
+  bottom: 0;
+  background-color: lightpink;
+}
