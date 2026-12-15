@@ -1,48 +1,25 @@
-# Mengatur Layout Menggunakan `<table>` di HTML
+﻿# Mengatur Layout Menggunakan `<div>` dan `position` di CSS
 
-```html
-<table></table>
+Layout dibuat dari elemen `<div>` untuk setiap bagian (`header`, `nav`, `section`, `article`, `aside`, `footer`) di dalam satu `<div class="container">`, lalu posisinya diatur dengan `position` di CSS.
+
+![Hasil akhir layout](preview.png)
+
+Container diberi `position: relative` sebagai acuan, dan semua bagiannya `position: absolute` dengan tinggi 40px (kecuali `aside`):
+
+```css
+.container {
+  margin: 50px;
+  height: 206px;
+  position: relative;
+}
+
+.header, .nav, .section, .article, .aside, .footer {
+  position: absolute;
+  border: 1px solid;
+  text-align: center;
+}
 ```
 
-Digunakan sebagai induk dari seluruh bagian-bagian dari tabel lalu diisi dengan:
+Bagian yang memenuhi lebar (`header`, `nav`, `footer`) diatur `left: 0; right: 0`, sedangkan `section` dan `article` diberi `right: 210px` untuk menyisakan ruang bagi `aside` di kanan. Posisi vertikalnya diatur dengan `top` yang naik 41px per baris, dan `footer` cukup diberi `bottom: 0`:
 
-```html
-<thead>
-  <tr>
-    <td colspan="2" align="center" height="40px">header</td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" height="40px">nav</td>
-  </tr>
-</thead>
-```
-
-Membuat header menjadi menjadi 2 baris, kemudian buatkan body nya
-
-```html
-<tbody>
-  <tr>
-    <td align="center" height="40px">section</td>
-    <td rowspan="2" align="center" height="40px">aside</td>
-  </tr>
-  <tr>
-    <td align="center" height="40px">article</td>
-  </tr>
-</tbody>
-```
-
-Membuat body dengan 2 baris di sebelah kiri dan 1 baris di sebelah kanan tetapi yang di bagian kanan memakan tempat untuk baris yang di bawahnya.
-
-```html
-<tfoot>
-  <tr>
-    <td colspan="2" align="center" height="40px">footer</td>
-  </tr>
-</tfoot>
-```
-
-Yang terakhir adalah menambahkan footer dengan 1 baris dan satu colom dengan memakan 1 kolom lagi.
-
-Untuk hasih akhir adalah seperti berikut:
-
-![alt text](preview.png)
+`aside` sejajar dengan `section` di atas, berakhir tepat di atas `footer`, dan lebarnya pas dengan ruang 210px yang ditinggalkan `section` dan `article`, sehingga terlihat mengisi dua baris di sebelah kanan.
